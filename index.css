@@ -1,0 +1,54 @@
+/* #box{
+    color : #ff00fc;
+    background-color: #fcfc00;
+
+
+} */
+
+/* button{
+    color : #00ff00;
+} */
+  
+/* h1{
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+}
+p{
+    font-family : 'Times new roman';
+} */
+
+/* #outer{
+    font-size: 25px;
+    text-align:center;
+}
+#inner{
+    font-size: 10px;
+    text-align:center;
+} */
+
+/* div{
+    text-align:center;
+    height: 100px;
+    width : 100px;
+     background-color: #00ff00;
+     border : 2px solid black; 
+     border-radius : 50%; 
+}  */
+
+div{
+    height : 60px;
+    background-color: #0f1111;
+
+}
+#xyz{
+    color : yellow;
+    font-size : 25px;
+
+}
+a{
+    margin-right: 200px;
+}
+button{
+    color: yellow;
+}
